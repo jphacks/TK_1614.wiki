@@ -48,13 +48,13 @@ Content-Type: application/json
 ```json
 {
   "user": {
-    "user_id": 29
-    "access_token": "11786e9cadc4b40862a5db4228d16ca1c85c7d2e",
-    "family_id": 29
+    "user_id": 35,
+    "access_token": "bf4ba0b068e40fa403089b68876a5ead752f886e",
+    "family_id": 33
   },
   "family": {
-    "family_id": 29,
-    "token": "fdd39f6941693813eaa1e887ca1f3dc121685f35"
+    "family_id": 33,
+    "token": "c3b08b16a5efee8ae92fce3e0871a62fea4168a0"
   },
   "meta": {
     "status": 200
