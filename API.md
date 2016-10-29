@@ -94,3 +94,40 @@ GET /user
   }
 }
 ```
+
+## 名詞の配列から物品名の候補を取得する (/item/candidate)
+
+* 認証: 不要？
+
+### リクエスト
+
+```
+POST /item/candidate
+Content-Type: application/json
+
+{"query":{"name":["か  　　き","ブ     　　　　　　 タ","ほげ"]}}
+```
+
+### レスポンス
+
+```json
+{
+  "item_master": [
+    {
+      "item_id": 1,
+      "item_name": "牡蠣",
+      "default_expire_days": 2,
+      "original_name": "か  　　き"
+    },
+    {
+      "item_id": 2,
+      "item_name": "豚肉",
+      "default_expire_days": 2,
+      "original_name": "ブ     　　　　　　 タ"
+    }
+  ],
+  "meta": {
+    "status": 200
+  }
+}
+```
