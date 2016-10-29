@@ -132,3 +132,49 @@ Content-Type: application/json
   }
 }
 ```
+
+## 今ある物品のリスト (/item/list)
+
+* 認証: __必要__
+
+### リクエスト
+
+```
+GET /item/list
+```
+
+### レスポンス
+
+```json
+{
+  "user_item": [
+    {
+      "user_item_id": 1,
+      "item_id": null,
+      "item_name": "麻婆豆腐 豆腐のせチーズ",
+      "expire_date": "2016-09-10"
+    },
+    {
+      "user_item_id": 2,
+      "item_id": 2,
+      "item_name": "ぶたにく",
+      "expire_date": "2016-10-02"
+    },
+    {
+      "user_item_id": 3,
+      "item_id": 2,
+      "item_name": "ぶたにく",
+      "expire_date": "2016-10-02"
+    },
+    {
+      "user_item_id": 4,
+      "item_id": 1,
+      "item_name": "牡蠣",
+      "expire_date": "2016-11-01"
+    }
+  ],
+  "meta": {
+    "status": 200
+  }
+}
+```
