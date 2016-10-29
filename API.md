@@ -30,7 +30,7 @@ Content-Type: application/json
 }
 ```
 
-## 端末を他の端末と連携する (/user/connect)
+## 端末を冷蔵庫端末と連携する (/user/connect)
 
 * 認証: 不要
 
