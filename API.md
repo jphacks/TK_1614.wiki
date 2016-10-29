@@ -217,6 +217,9 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
 ### リクエスト
 
 ```
+POST /item/delete
+x-access-token: user_access_tokencadca28fb79b448e65944114c86
+
 {"user_item_id":[3,3,4]}
 ```
 
