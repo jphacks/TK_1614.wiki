@@ -74,7 +74,7 @@ Content-Type: application/json
 
 ```
 GET /user
-x-access-token: user_access_token403089b68876a5ead752f886e
+x-access-token: user_access_tokencadca28fb79b448e65944114c86
 ```
 
 ### レスポンス
