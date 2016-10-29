@@ -141,6 +141,7 @@ Content-Type: application/json
 
 ```
 GET /item/list
+x-access-token: user_access_tokencadca28fb79b448e65944114c86
 ```
 
 ### レスポンス
