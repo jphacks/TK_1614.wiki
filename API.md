@@ -179,3 +179,33 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
   }
 }
 ```
+
+## 商品を冷蔵庫に追加する (/item/add)
+
+* 認証: __必要__
+
+### リクエスト
+
+```
+POST /item/add
+x-access-token: user_access_tokencadca28fb79b448e65944114c86
+
+{ "user_item":
+    [
+      { "item_id": null,
+        "item_name": "かぼちゃ",
+        "expire_date": "2017-01-01"},
+      { "item_id": 3,
+        "item_name": "か↓き↑",
+        "expire_date": "2017-01-01"}]}
+```
+
+### レスポンス
+
+```json
+{
+  "meta": {
+    "status": 200
+  }
+}
+```
