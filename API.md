@@ -209,3 +209,23 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
   }
 }
 ```
+
+## 冷蔵庫から商品を削除する (/item/delete)
+
+* 認証: __必要__
+
+### リクエスト
+
+```
+{"user_item_id":[3,3,4]}
+```
+
+### レスポンス
+
+```json
+{
+  "meta": {
+    "status": 200
+  }
+}
+```
