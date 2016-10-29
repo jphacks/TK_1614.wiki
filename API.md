@@ -96,14 +96,14 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
 }
 ```
 
-## 名詞の配列から物品名の候補を取得する (/item/candidate)
+## 名詞の配列から物品名の候補を取得する (/item/candidates)
 
 * 認証: 不要？
 
 ### リクエスト
 
 ```
-POST /item/candidate
+POST /item/candidates
 Content-Type: application/json
 
 {"query":{"name":["か  　　き","ブ     　　　　　　 タ","ほげ"]}}
