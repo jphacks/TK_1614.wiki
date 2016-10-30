@@ -204,6 +204,20 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
 
 ```json
 {
+  "user_item": [
+    {
+      "user_item_id": 5,
+      "item_id": null,
+      "item_name": "かぼちゃ",
+      "expire_date": "2017-01-01"
+    },
+    {
+      "user_item_id": 6,
+      "item_id": 3,
+      "item_name": "か↓き↑",
+      "expire_date": "2017-01-01"
+    }
+  ],
   "meta": {
     "status": 200
   }
