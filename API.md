@@ -153,25 +153,29 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
       "user_item_id": 1,
       "item_id": null,
       "item_name": "麻婆豆腐 豆腐のせチーズ",
-      "expire_date": "2016-09-10"
+      "expire_date": "2016-09-10",
+      "price": null
     },
     {
       "user_item_id": 2,
       "item_id": 2,
       "item_name": "ぶたにく",
-      "expire_date": "2016-10-02"
+      "expire_date": "2016-10-02",
+      "price": 290141
     },
     {
       "user_item_id": 3,
       "item_id": 2,
       "item_name": "ぶたにく",
-      "expire_date": "2016-10-02"
+      "expire_date": "2016-10-02",
+      "price": 180
     },
     {
       "user_item_id": 4,
       "item_id": 1,
       "item_name": "牡蠣",
-      "expire_date": "2016-11-01"
+      "expire_date": "2016-11-01",
+      "price": 59
     }
   ],
   "meta": {
@@ -197,7 +201,8 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
         "expire_date": "2017-01-01"},
       { "item_id": 3,
         "item_name": "か↓き↑",
-        "expire_date": "2017-01-01"}]}
+        "expire_date": "2017-01-01",
+        "price": 100}]}
 ```
 
 ### レスポンス
@@ -209,13 +214,15 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
       "user_item_id": 5,
       "item_id": null,
       "item_name": "かぼちゃ",
-      "expire_date": "2017-01-01"
+      "expire_date": "2017-01-01",
+      "price": null
     },
     {
       "user_item_id": 6,
       "item_id": 3,
       "item_name": "か↓き↑",
-      "expire_date": "2017-01-01"
+      "expire_date": "2017-01-01",
+      "price": null
     }
   ],
   "meta": {
