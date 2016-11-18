@@ -253,3 +253,49 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
   }
 }
 ```
+
+## LINE連携 (ユーザーIDバージョン) (/line/user)
+
+* 認証: __必要__
+
+### リクエスト
+
+```
+POST /line/user
+x-access-token: user_access_tokencadca28fb79b448e65944114c86
+
+{"line_user_id": "AngoukaSaretaTotemoSubarashikuMecchaNagaiMojiretsu"}
+```
+
+### レスポンス
+
+```json
+{
+  "meta": {
+    "status": 200
+  }
+}
+```
+
+## LINE連携 (グループIDバージョン) (/line/group)
+
+* 認証: __必要__
+
+### リクエスト
+
+```
+POST /line/group
+x-access-token: user_access_tokencadca28fb79b448e65944114c86
+
+{"line_user_id": "AngoukaSaretaTotemoSubarashikuMecchaNagaiMojiretsu"}
+```
+
+### レスポンス
+
+```json
+{
+  "meta": {
+    "status": 200
+  }
+}
+```
