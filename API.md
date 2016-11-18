@@ -287,7 +287,7 @@ x-access-token: user_access_tokencadca28fb79b448e65944114c86
 POST /line/group
 x-access-token: user_access_tokencadca28fb79b448e65944114c86
 
-{"line_user_id": "AngoukaSaretaTotemoSubarashikuMecchaNagaiMojiretsu"}
+{"line_group_id": "AngoukaSaretaTotemoSubarashikuMecchaNagaiMojiretsu"}
 ```
 
 ### レスポンス
